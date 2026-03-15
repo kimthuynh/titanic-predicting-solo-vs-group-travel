@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/kimth/OneDrive/Documents/Projects/Machine Learning/titanic-predicting-solo-vs-group-travel/mlruns/1/models/m-5e8609893acb4dc3bc40097a74ed7183/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.8.1
+model_id: m-5e8609893acb4dc3bc40097a74ed7183
+model_size_bytes: 6540078
+model_uuid: m-5e8609893acb4dc3bc40097a74ed7183
+prompts: null
+run_id: fd71dbc749994900bb0b1c562ec276b6
+utc_time_created: '2026-03-15 00:30:06.365767'
